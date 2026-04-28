@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<torneosATP>
+	<torneo>
+		<nombre>Torneo Alge</nombre>
+		
+		<FechaIni>2026-04-20</FechaIni>
+		
+		<FechaFin>2026-04-25</FechaFin>
+		
+		<puntosATP>
+			<ronda puntos="10">2da ronda</ronda>
+			
+			<ronda puntos="20">semis</ronda>
+			
+			<ronda puntos="15">finalista</ronda>
+		</puntosATP>
+		
+		<cuadro>
+			<cruce numero="1">
+				<jugador nombre="Antonio" rankingTorneo="4">j1</jugador>
+				<jugador nombre="Paco" rankingTorneo="1">j2</jugador>
+			</cruce>
+			
+			<cruce numero="2">
+				<jugador nombre="Pepe" rankingTorneo="3">j3</jugador>
+				<jugador nombre="Juan" rankingTorneo="2">j4</jugador>
+			</cruce>
+		</cuadro>
+		
+		<partidos>
+			<partido estado="finalizado">
+			
+			<tipo>individual femenino</tipo>
+			
+			<jugadores>
+				<lado1>
+					<jugador nombre="Antonio" rankingTorneo="4">j1</jugador>
+				</lado1>
+				
+				<lado2>
+					<jugador nombre="Paco" rankingTorneo="1">j2</jugador>
+				</lado2>
+			</jugadores>
+			
+			<resultado>
+				<set numero="3">
+					<juegos lado1="3" lado2="4">
+						<puntosJuego lado1="AD" lado2="30"/>
+					</juegos>
+				</set>
+			</resultado>
+			
+			</partido>
+			
+			<partido estado="en juego">
+			
+			<tipo>dobles mixtos</tipo>
+			
+			<jugadores>
+				<lado1>
+					<jugador nombre="Antonio" rankingTorneo="4">j1</jugador>
+				</lado1>
+				
+				<lado2>
+					<jugador nombre="Paco" rankingTorneo="1">j2</jugador>
+				</lado2>
+			</jugadores>
+			
+			<resultado>
+				<set numero="5">
+					<juegos lado1="4" lado2="5">
+						<puntosJuego lado1="15" lado2="15"/>
+					</juegos>
+				</set>
+			</resultado>
+			
+			</partido>
+			
+		</partidos>
+		
+	</torneo>
+
+	<torneo>
+		<nombre>Torneo Alge</nombre>
+		
+		<FechaIni>2026-04-20</FechaIni>
+		
+		<FechaFin>2026-04-25</FechaFin>
+		
+		<puntosATP>
+			<ronda puntos="30">2da ronda</ronda>
+			
+			<ronda puntos="40">semis</ronda>
+			
+			<ronda puntos="15">finalista</ronda>
+		</puntosATP>
+		
+		<cuadro>
+			<cruce numero="1">
+				<jugador nombre="Miguel" rankingTorneo="4">j1</jugador>
+				<jugador nombre="Hugo" rankingTorneo="1">j2</jugador>
+			</cruce>
+			
+			<cruce numero="2">
+				<jugador nombre="Alejandro" rankingTorneo="6">j3</jugador>
+				<jugador nombre="Pedro" rankingTorneo="3">j4</jugador>
+			</cruce>
+		</cuadro>
+		
+		<partidos>
+			<partido estado="finalizado">
+			
+			<tipo>individual masculino</tipo>
+			
+			<jugadores>
+				<lado1>
+					<jugador nombre="Miguel" rankingTorneo="4">j1</jugador>
+				</lado1>
+				
+				<lado2>
+					<jugador nombre="Hugo" rankingTorneo="1">j2</jugador>
+				</lado2>
+			</jugadores>
+			
+			<resultado>
+				<set numero="3">
+					<juegos lado1="3" lado2="4">
+						<puntosJuego lado1="40" lado2="0"/>
+					</juegos>
+				</set>
+			</resultado>
+			
+			</partido>
+			
+			<partido estado="en juego">
+			
+			<tipo>dobles femenino</tipo>
+			
+			<jugadores>
+				<lado1>
+					<jugador nombre="Antonio" rankingTorneo="4">j1</jugador>
+				</lado1>
+				
+				<lado2>
+					<jugador nombre="Paco" rankingTorneo="1">j2</jugador>
+				</lado2>
+			</jugadores>
+			
+			<resultado>
+				<set numero="1">
+					<juegos lado1="3" lado2="4">
+						<puntosJuego lado1="40" lado2="0"/>
+					</juegos>
+				</set>
+				
+				<set numero="2">
+					<juegos lado1="1" lado2="4">
+						<puntosJuego lado1="40" lado2="0"/>
+					</juegos>
+				</set>
+			</resultado>
+			
+			</partido>
+		</partidos>
+		
+	</torneo>
+
+</torneosATP>

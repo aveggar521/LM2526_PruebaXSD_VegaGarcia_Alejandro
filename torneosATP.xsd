@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+<xs:element name="torneosATP">
+	<xs:complexType>
+		<sequence>
+			<xs:element name="nombre" type="xs:string"/>
+			
+			<xs:element  name="FechaIni" type="xs:date"/>
+			
+			<xs:element  name="FechaFin" type="xs:date"/>
+			
+			<xs:element name="puntosATP">
+				<xs:complexType>
+					<xs:sequence>
+						<xs:element name="ronda">
+							<xs:attribute name="puntos" type="xs:positiveInteger" use="required"/>
+							  <xs:simpleType name="tipoRonda">
+							  <xs:restriction base="xs:string">
+								  <xs:enumeration value="2da ronda"/>
+								  <xs:enumeration value="3ra ronda"/>
+								  <xs:enumeration value="cuartos"/>
+								  <xs:enumeration value="semis"/>
+								  <xs:enumeration value="finalista"/>
+								  <xs:enumeration value="ganador"/>
+							  </xs:restriction>
+							</xs:simpleType>
+						</xs:element>
+					</xs:sequence>
+				</xs:complexType>
+			</xs:element>
+			
+			<xs:element name="cuadro">
+				
+				<xs:complexType>
+					<sequence>
+						
+						<xs:element name="cruce/>
+							<xs:attribute name="numero" type="xs:positiveInteger" use="optional"/>
+							<xs:element name="jugador" type="xs:string" minOccurs="2" maxOccurs="2">
+								<xs:attribute name="nombre" type="xs:string" use="required"/>
+								<xs:attribute name="rankingTorneo" type="xs:positiveInteger" use="required"/>
+							</xs:element>
+							
+					</sequence>
+				</xs:complexType>
+				
+			</xs:element>
+			
+			<xs:element name="partidos">
+				<xs:complexType>
+					<xs:sequence>
+					
+						<xs:attribute name="estado">
+							<xs:simpleType>
+								<xs:restriction>
+									<xs:enumeration value="en juego"/>
+									<xs:enumeration value="finalizado"/>
+								</xs:restriction>
+							</xs:simpleType>
+						</xs:attribute>
+						
+						<xs:element name="tipo">
+							<xs:simpleType>
+								<xs:restriction>
+									<xs:enumeration value="individual masculino"/>
+									<xs:enumeration value="individual femenino"/>
+									<xs:enumeration value="dobles masculino"/>
+									<xs:enumeration value="dobles femenino"/>
+									<xs:enumeration value="dobles mixtos"/>
+								</xs:restriction>
+							</xs:simpleType>
+						</xs:element>
+						
+						
+						<xs:element name="jugadores">
+							<xs:complexType>
+								<xs:sequence>
+								
+									<xs:element name="lado1">
+										<xs:complexType>
+											<xs:sequence>
+												<xs:element name="jugador">
+													<xs:simpleContent>
+														<xs:attribute name="nombre" type="xs:string" use="required"/>
+														<xs:attribute name="rankingTorneo" type="xs:positiveInteger" use="required"/>
+													</xs:simpleContent>
+												</xs:element>
+											</xs:sequence>
+										</xs:complexType>
+									</xs:element>
+									
+									<xs:element name="lado2">
+										<xs:complexType>
+											<xs:complexType>
+											<xs:sequence>
+												<xs:element name="jugador">
+													<xs:simpleContent>
+														<xs:attribute name="nombre" type="xs:string" use="required"/>
+														<xs:attribute name="rankingTorneo" type="xs:positiveInteger" use="required"/>
+													</xs:simpleContent>
+												</xs:element>
+											</xs:sequence>
+										</xs:complexType>
+									</xs:element>
+									
+								</xs:sequence>
+							</xs:complexType>
+						</xs:element>
+						
+						<xs:element name="resultado>
+							<complexType>
+								<sequence>
+									<xs:element mame="set">
+										<xs:complexType>
+											<xs:sequence>
+												<xs:attribute name="numero" type="xs:positiveInteger" use="required"/>
+												
+												<xs:element name="juegos">
+													<complexType>
+														<sequence>
+														
+															<xs:attribute name="lado1" type="xs:positiveInteger" use="required"/>
+															<xs:attribute name="lado2" type="xs:positiveInteger" use="required"/>
+															
+															<xs:element name="puntosjuego">
+																<xs:complexType>
+																
+																	<xs:attribute name="lado1" type="xs:positiveInteger" use="required"/>
+																	
+																		 <xs:simpleType name="puntuacionLado1">
+																			<xs:restriction base="xs:positiveInteger">
+																				<xs:enumeration value="0"/>
+																				<xs:enumeration value="15"/>
+																				<xs:enumeration value="30"/>
+																				<xs:enumeration value="40"/>
+																				<xs:enumeration value="AD"/>
+																			</xs:restriction>
+																		</xs:simpleType>
+																		
+																	<xs:attribute name="lado2" type="puntuacionLado2" use="required"/>
+																		<xs:simpleType name="estadoPedidoType">
+																			<xs:restriction base="xs:positiveInteger">
+																				<xs:enumeration value="0"/>
+																				<xs:enumeration value="15"/>
+																				<xs:enumeration value="30"/>
+																				<xs:enumeration value="40"/>
+																				<xs:enumeration value="AD"/>
+																			</xs:restriction>
+																		</xs:simpleType>
+																	
+																</xs:complexType>
+															</xs:element>
+															
+														</sequence>
+													</complexType>
+												</xs:element> 
+												
+											</xs:sequence>
+										</xs:complexType>
+									</xs:element>
+								</sequence>
+							</complexType>
+						</xs:element>
+						
+						
+					</xs:sequence>
+				</xs:complexType>
+			</xs:element>
+			
+			
+		</sequence>
+	</xs:complexType>
+
+
+</xs:element>
