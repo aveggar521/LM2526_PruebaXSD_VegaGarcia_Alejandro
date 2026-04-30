@@ -30,25 +30,25 @@
 		<partidos>
 			<partido estado="finalizado">
 			
-			<tipo>individual femenino</tipo>
-			
-			<jugadores>
-				<lado1>
-					<jugador nombre="Antonio" rankingTorneo="4">j1</jugador>
-				</lado1>
+				<tipo>individual femenino</tipo>
 				
-				<lado2>
-					<jugador nombre="Paco" rankingTorneo="1">j2</jugador>
-				</lado2>
-			</jugadores>
-			
-			<resultado>
-				<set numero="3">
-					<juegos lado1="3" lado2="4">
-						<puntosJuego lado1="AD" lado2="30"/>
-					</juegos>
-				</set>
-			</resultado>
+				<jugadores>
+					<lado1>
+						<jugador nombre="Antonio" rankingTorneo="4">j1</jugador>
+					</lado1>
+					
+					<lado2>
+						<jugador nombre="Paco" rankingTorneo="1">j2</jugador>
+					</lado2>
+				</jugadores>
+				
+				<resultado>
+					<set numero="3">
+						<juegos lado1="3" lado2="4">
+							<puntosJuego lado1="AD" lado2="30"/>
+						</juegos>
+					</set>
+				</resultado>
 			
 			</partido>
 			
